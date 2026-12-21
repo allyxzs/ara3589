@@ -1,0 +1,33 @@
+{
+ "n": 3589,
+ "name": "Backup & Photo Archive Practice Coach",
+ "function": "plans a gentle practice routine for archived photos: sessions, frames, review time and a 4-week goal",
+ "palette": "#94a3b8",
+ "layout": "ledger",
+ "port": 35890,
+ "defaults": [
+  3.0,
+  30.0,
+  200.0,
+  25.0
+ ],
+ "result": [
+  1.5,
+  600.0,
+  22.5,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Frames per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Frames per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\"/></svg>"
+}
